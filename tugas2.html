@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Praktikum 2 - HTML CSS Lanjutan</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Menghubungkan file desain (CSS) ke HTML -->
+  </head>
+  <body>
+    <div class="container">
+      <!-- Wadah utama pembungkus seluruh konten -->
+      <h1>Pendaftaran Mahasiswa Baru</h1>
+
+      <form action="" method="get">
+        <!-- Mengirim data lewat URL (terlihat di browser) -->
+        <div class="form-group">
+          <label for="npm">NPM (Nomor Pokok Mahasiswa)</label>
+          <input type="text" name="npm" id="npm" />
+        </div>
+
+        <div class="form-group">
+          <label for="nama">Nama Lengkap</label>
+          <input type="text" name="nama" id="nama" />
+        </div>
+
+        <div class="form-group">
+          <label for="alamat">Alamat</label>
+          <textarea name="alamat" id="alamat"></textarea>
+        </div>
+
+        <div class="form-group">
+          <label>Jenis Kelamin</label>
+          <div class="radio-group">
+            <input type="radio" name="jk" id="laki" value="Laki-Laki" />
+            <label for="laki">Laki-Laki</label>
+          </div>
+          <div class="radio-group">
+            <input type="radio" name="jk" id="perempuan" value="Perempuan" />
+            <label for="perempuan">Perempuan</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="jurusan">Program Studi</label>
+          <select name="jurusan" id="jurusan">
+            <option value="Teknik Informatika">Informatika</option>
+            <option value="Sistem Informasi">Sistem Informasi</option>
+          </select>
+        </div>
+
+        <button type="submit">Tambah</button>
+      </form>
+    </div>
+  </body>
+</html>

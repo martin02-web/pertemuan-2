@@ -1,0 +1,16 @@
+body {
+  font-family: Arial, sans-serif;
+}
+table {
+  border-collapse: collapse;
+  width: 95%;
+  margin-top: 20px;
+}
+th {
+  background-color: #f2f2f2;
+  font-size: 12px;
+}
+td {
+  text-align: center;
+  font-size: 11px;
+}

@@ -1,0 +1,76 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+  color: #333;
+  display: flex; /* Mengaktifkan mode flexbox agar konten bisa diatur posisinya */
+  justify-content: center; /* Menaruh seluruh form tepat di tengah secara horizontal */
+  padding: 40px; /* Memberi ruang antara tepi layar dengan isi form */
+}
+
+.container {
+  width: 100%;
+  max-width: 600px; /* Membatasi lebar form agar tidak terlalu melar di layar PC */
+}
+
+h1 {
+  text-align: center; /* Membuat judul teks berada di tengah */
+  color: #2c3e50;
+  margin-bottom: 30px; /* Memberi jarak antara judul dan awal input form */
+}
+
+.form-group {
+  margin-bottom: 15px; /* Memberi jarak antar baris input */
+}
+
+label {
+  display: block; /* Memaksa label jadi baris sendiri (input di bawahnya) */
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #666;
+}
+
+input[type="text"],
+textarea,
+select {
+  width: 100%; /* Membuat kotak input selebar kontainer (penuh) */
+  padding: 10px; /* Memberi ruang di dalam kotak agar teks tidak menempel ke garis */
+  border: 1px solid #ccc;
+  border-radius: 4px; /* Membuat sudut kotak sedikit melengkung */
+  box-sizing: border-box; /* Menjaga ukuran tetap pas meskipun ditambah padding/border */
+  font-size: 14px;
+}
+
+textarea {
+  height: 80px;
+  resize: vertical; /* User hanya boleh tarik tinggi kotak ke bawah saja */
+}
+
+.radio-group {
+  display: flex; /* Membuat bulatan radio dan teksnya sejajar ke samping */
+  align-items: center; /* Menyeimbangkan posisi bulatan dan teks agar lurus */
+  margin-bottom: 5px;
+}
+
+.radio-group input {
+  margin-right: 10px; /* Memberi jarak antara titik radio dengan teks pilihannya */
+}
+
+.radio-group label {
+  margin-bottom: 0;
+  cursor: pointer; /* Mengubah kursor jadi tangan agar user tahu itu bisa diklik */
+}
+
+button {
+  background-color: #007bff; /* Warna utama tombol (Biru) */
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer; /* Efek kursor tangan saat diarahkan ke tombol */
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #0056b3; /* Efek warna berubah jadi biru tua saat kursor di atas tombol */
+}

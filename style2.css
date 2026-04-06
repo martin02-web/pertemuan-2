@@ -1,0 +1,22 @@
+/* Mengatur agar area galeri tidak selebar layar (membuatnya kecil di tengah) */
+.container {
+  width: 450px; /* Ukuran ini akan membuat galeri terlihat mungil seperti di modul */
+  margin: auto;
+  text-align: left;
+}
+
+/* Mengatur Grid menjadi 3 kolom */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px; /* Jarak antar gambar */
+  margin-top: 20px;
+}
+
+/* Mengatur ukuran gambar agar seragam dan kecil */
+.gallery img {
+  width: 100%; /* Mengikuti lebar kolom grid */
+  height: 120px; /* Tentukan tinggi pasti agar kotak gambar seragam */
+  object-fit: cover; /* Agar gambar tidak gepeng saat ukurannya dipaksa */
+  border-radius: 4px;
+}
